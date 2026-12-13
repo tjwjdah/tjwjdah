@@ -33,15 +33,15 @@ C++과 Unreal Engine을 중심으로 게임 클라이언트 개발을 공부하�
 
 ### DirectX 11
 
-| 프로젝트 | 주요 구현 기술 |
-|---|---|
+| 프로젝트 | 주요 구현 기술 | 시연 영상 |
+|---|---|---|
 | [Guardian Tales](https://github.com/tjwjdah/Directx11_Portfolio_GuardianTales) | 캐릭터 전투, 동료 AI, 충돌 처리, 맵 에디터 | [시연 영상 (6분 29초)](https://www.youtube.com/watch?v=o8DtHcs6mCU) |
 | [Furi](https://github.com/tjwjdah/Directx11_Portfolio_Furi) | 후처리, 섀도우맵, 파티클, 보스 전투 | [시연 영상 (4분 32초)](https://www.youtube.com/watch?v=3XedrRiZyg8) |
 
 ### WinAPI
 
-| 프로젝트 | 내용 |
-|---|---|
+| 프로젝트 | 내용 | 시연 영상 |
+|---|---|---|
 | [Pokémon](https://github.com/tjwjdah/WinApi_Portfolio_Pokemon) | WinAPI 기반 2D 게임 모작 프로젝트 | [시연 영상 (5분 59초)](https://www.youtube.com/watch?v=If_GMbw_9H4) |
 
 각 프로젝트의 상세 구현 내용과 시연 영상은 저장소 README에서 확인할 수 있습니다.
