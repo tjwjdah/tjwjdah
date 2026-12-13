@@ -27,11 +27,11 @@ C++을 중심으로 WinAPI, DirectX 11, Unreal Engine을 활용한 프로젝트�
 
 ### Unreal Engine · AI 협업
 
-| 프로젝트 | 주요 구현 기술 |
-|---|---|
-| [Echo Assault - UE5.5](https://github.com/tjwjdah/EchoAssault) | 이동·공격 데이터 기록 및 재생, ISM 탄환 일괄 갱신, AI(Codex) 협업 및 빌드·테스트 자동화 |
+| 프로젝트 | 주요 구현 기술 | 시연 영상 |
+|---|---|---|
+| [Echo Assault - UE5.5](https://github.com/tjwjdah/EchoAssault) | 이동·공격 데이터 기록 및 재생, ISM 탄환 일괄 갱신, AI(Codex) 협업 및 빌드·테스트 자동화 | [시연 영상 (1분 36초)](https://www.youtube.com/watch?v=v_glccnfzbg) |
 
-**[상세 PDF](https://github.com/tjwjdah/EchoAssault/blob/main/Docs/Echo_Assault_AI_Game_Portfolio.pdf)** · **[시연 영상 (1분 36초)](https://www.youtube.com/watch?v=v_glccnfzbg)**
+**[상세 PDF](https://github.com/tjwjdah/EchoAssault/blob/main/Docs/Echo_Assault_AI_Game_Portfolio.pdf)**
 
 ### DirectX 11
 
