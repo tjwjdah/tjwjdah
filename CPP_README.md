@@ -35,15 +35,15 @@ C++을 중심으로 WinAPI, DirectX 11, Unreal Engine을 활용한 프로젝트�
 
 ### DirectX 11
 
-| 프로젝트 | 주요 구현 기술 |
-|---|---|
+| 프로젝트 | 주요 구현 기술 | 시연 영상 |
+|---|---|---|
 | [Guardian Tales](https://github.com/tjwjdah/Directx11_Portfolio_GuardianTales) | ImGui 기반 맵 편집 도구, OBB 충돌 판정, 객체 상태 관리 | [시연 영상 (6분 29초)](https://www.youtube.com/watch?v=o8DtHcs6mCU) |
 | [Furi](https://github.com/tjwjdah/Directx11_Portfolio_Furi) | 화면 후처리, 섀도우맵, 셰이더 기반 파티클 | [시연 영상 (4분 32초)](https://www.youtube.com/watch?v=3XedrRiZyg8) |
 
 ### WinAPI
 
-| 프로젝트 | 주요 구현 기술 |
-|---|---|
+| 프로젝트 | 주요 구현 기술 | 시연 영상 |
+|---|---|---|
 | [Pokémon](https://github.com/tjwjdah/WinApi_Portfolio_Pokemon) | WinAPI 기반 2D 게임 구현 | [시연 영상 (5분 59초)](https://www.youtube.com/watch?v=If_GMbw_9H4) |
 
 각 프로젝트의 상세 구현 내용과 소스 코드, 시연 영상은 개별 저장소에서 확인할 수 있습니다.
